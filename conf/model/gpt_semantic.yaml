@@ -1,0 +1,6 @@
+# GPT with the category head: a two-layer MLP (n_embd -> n_embd/2 -> classes, SiLU) on the
+# final hidden state of every feature token, trained jointly with next-token prediction.
+defaults:
+  - gpt
+
+semantic_num_classes: 23

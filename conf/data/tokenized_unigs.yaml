@@ -1,0 +1,13 @@
+# Tokens of the composed scenes + per-latent category labels - GPT training.
+defaults:
+  - tokenized_vfront
+
+# Token streams written by tokenize_dataset.py with the fine-tuned VQ-VAE.
+data_path: ???
+# The fine-tuned VQ-VAE that wrote the tokens.
+vqvae_path: ???
+
+preprocessed_subpath: v0.025_sigmoid_uniform_tanh/point_cloud/iteration_35000/ckpt.pt
+
+# Per-latent labels from scripts/build_slot_labels.py ({house}/{variant}.npz).
+slot_labels_path: ???

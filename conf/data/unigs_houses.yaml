@@ -1,0 +1,12 @@
+# Composed 3D-FRONT scenes built by data_construction/ - VQ-VAE fine-tuning and tokenization.
+defaults:
+  - vfront_houses
+
+# compose_scene.py output root (one <house>/ directory per scene).
+data_path: ???
+# Furnished renders of the same houses (render_front3d.py): cameras, images and depth
+# for the re-rendering loss.
+transforms_path: ???
+img_path: ???
+
+gaussian_subpath: v0.025_sigmoid_uniform_tanh/point_cloud/iteration_35000/ckpt.pth
