@@ -2,10 +2,10 @@
   <img src="fig/logo.jpg" width="100%" alt="UniGaussianGPT" />
 </div>
 
-<h1 align="center">UniGaussianGPT: Composable Autoregressive Semantic 3D Gaussians Modeling</h1>
+<h1 align="center">UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</h1>
 
 <p align="center">
-  <a href="https://aresxie.top/unigaussiangpt/assets/paper/UniGaussianGPT.pdf"><img src="https://img.shields.io/badge/Paper-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper"></a>
+  <a href="https://arxiv.org/pdf/2612.07585"><img src="https://img.shields.io/badge/arXiv-2612.07585-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2612.07585"></a>
   <a href="https://aresxie.top/unigaussiangpt/"><img src="https://img.shields.io/badge/Project%20Page-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
   <a href="https://github.com/AresCheah/UniGaussianGPT"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
   <a href="https://aresxie.top/unigaussiangpt/assets/video/promo.mp4"><img src="https://img.shields.io/badge/Video-FF0000?style=for-the-badge&logo=airplayvideo&logoColor=white" alt="Promo Video"></a>
@@ -19,7 +19,7 @@
   <a href="https://qihangcao.github.io/">Qihang Cao</a><sup>1</sup> &nbsp;
   <a href="https://scholar.google.com/citations?user=U_FlSxYAAAAJ&hl=en">Jinghao Guo</a><sup>1</sup> &nbsp;
   <a href="https://donydchen.github.io/">Donny Y. Chen</a><sup>3</sup> &nbsp;
-  <a href="https://jwbian.net/">Jia-Wang Bian</a><sup>1</sup>
+  <a href="https://jwbian.net/">Jia-Wang Bian</a><sup>1,†</sup>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
   <sup>3</sup>Monash University
 </p>
 
-<p align="center"><sup>*</sup>Equal contribution.</p>
+<p align="center"><sup>*</sup>Equal contribution. &nbsp; <sup>†</sup>Corresponding author.</p>
 
 <p align="center">
   <a href="https://aresxie.top/unigaussiangpt/assets/video/promo.mp4"><img src="fig/demo_preview.webp" alt="UniGaussianGPT demo: a house written token by token, labeled with one click, and completed from a partial scene" width="100%"></a>
@@ -350,10 +350,10 @@ python render_orbit_batch.py --input outputs/generate/samples \
 
 ```bibtex
 @article{xie2026unigaussiangpt,
-  title   = {UniGaussianGPT: Composable Autoregressive Semantic 3D Gaussians Modeling},
+  title   = {UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes},
   author  = {Xie, Yuchen and Wang, Weijie and Gao, Zihui and Cao, Qihang and
              Guo, Jinghao and Chen, Donny Y. and Bian, Jia-Wang},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.07585},
   year    = {2026}
 }
 ```
